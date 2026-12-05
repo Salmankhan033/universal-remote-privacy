@@ -128,7 +128,13 @@
     </div>
     <h3>Accessibility service (car screen only)</h3>
     <p>The app includes an optional accessibility service called “Universal Remote car control”. It is used <strong>only on an Android car screen</strong> that you have set up for car screen mode, and only after you turn it on yourself in Android's Accessibility settings.</p>
-    <p>It lets your paired phone press Back, Home and Recents, tap, swipe, open apps and type into the text box you select on the car screen. It only looks for the text box you are typing into. <strong>It does not read, record, store or send anything shown on the screen</strong>, to your phone, to us, or to anyone else. You can turn it off at any time in Android Settings → Accessibility.</p>
+    <p>The app uses the Android AccessibilityService API for this. Before you turn it on, the app shows a notice explaining what it does and asks you to agree.</p>
+    <p>It lets your paired phone press Back, Home and Recents, tap, swipe, open apps, type into the text box you select and tap the open app's search button on the car screen. To do this it accesses:</p>
+    <ul>
+      <li><strong>The name of the app open on the car screen.</strong> It is sent only to your paired phone, directly over your Wi-Fi or hotspot, so the phone can offer “Search in this app”.</li>
+      <li><strong>The text boxes and search buttons of the open app</strong>, read only when you send text from your phone, so the text goes in the right place.</li>
+    </ul>
+    <p><strong>It does not record, store or send anything else shown on the screen</strong>, and nothing it accesses is sent to us, to the internet or to anyone else. It is not used for any other purpose. You can turn it off at any time in Android Settings → Accessibility.</p>
     <h3>Voice search</h3>
     <p>When you tap the microphone, the app uses your phone's built-in speech recognition (for example Google's). Your voice is processed by that service under its own privacy policy. The app receives only the recognized text, which it sends to your TV.</p>
   </section>
